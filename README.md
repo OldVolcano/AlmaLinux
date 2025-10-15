@@ -1,0 +1,2 @@
+# AlmaLinux
+AlmaLinux with Salt
